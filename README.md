@@ -1,42 +1,9 @@
-<div align="center">
-    <img src="assets/github-logo.gif" />
-</div>
-
-## 👋 Hello, I’m Virgiawan Listiyandi!
-
-I am a **Full Stack Developer** skilled in turning business needs into functional systems. I have experience working with cross-functional teams and am proficient in various technologies, including **Angular, React, Vue, Laravel, NodeJS and Flutter** which enable me to handle both frontend and backend development.
-
-Additionally, I have a strong interest in graphic design 🎨, allowing me to enhance user experiences.
-
-
-### 🛠 My Main Stack & Tools
-
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-<br />
-
-![](https://komarev.com/ghpvc/?username=virgiawanly)
-
-<br />
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/virgiawanly/virgiawanly/output/puzzle-bobble-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/virgiawanly/virgiawanly/output/puzzle-bobble-contribution-graph.svg" />
-    <img src="https://raw.githubusercontent.com/virgiawanly/virgiawanly/output/puzzle-bobble-contribution-graph-dark.svg" alt="Puzzle Bobble-style contribution graph" width="100%" />
-  </picture>
-</p>
+<p align="center"><a href="https://linkedin.com/in/virgiawanly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.png"><img src="assets/profile/hero-light.png" width="100%" alt="Virgiawan, full stack developer in West Java, Indonesia. Full stack, frontend, backend, mobile and design."></picture></a></p>
+<p align="center"><a href="https://linkedin.com/in/virgiawanly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/about-dark.png"><img src="assets/profile/about-light.png" width="100%" alt="Full stack, with an eye for UI/UX. I love exploring new technology and building systems that are interesting to work on, with UI/UX that feels good to use."></picture></a></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/ai-header-dark.png"><img src="assets/profile/ai-header-light.png" width="100%" alt="AI in my workflow. My lovely teammates."></picture></p>
+<p align="center"><a href="https://claude.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/ai-claude-dark.png"><img src="assets/profile/ai-claude-light.png" width="34.5%" alt="Claude"></picture></a><a href="https://chatgpt.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/ai-chatgpt-dark.png"><img src="assets/profile/ai-chatgpt-light.png" width="31%" alt="ChatGPT"></picture></a><a href="https://gemini.google.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/ai-gemini-dark.png"><img src="assets/profile/ai-gemini-light.png" width="34.5%" alt="Gemini"></picture></a></p>
+<p align="center"><a href="https://github.com/virgiawanly?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/what-dark.png"><img src="assets/profile/what-light.png" width="100%" alt="What I do: web development, mobile development and UI/UX design."></picture></a></p>
+<p align="center"><a href="https://github.com/virgiawanly?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stack-dark.png"><img src="assets/profile/stack-light.png" width="100%" alt="Stack. Frontend: React, Next.js, Angular, Vue, TypeScript, Tailwind. Backend: Laravel, Node.js, Go, PostgreSQL. Mobile: Flutter, Ionic. Workflow: Git, Docker, Figma."></picture></a></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/virgiawanly/virgiawanly/output/puzzle-bobble-contribution-graph-dark.svg"><img src="https://raw.githubusercontent.com/virgiawanly/virgiawanly/output/puzzle-bobble-contribution-graph.svg" width="100%" alt="Puzzle Bobble-style contribution graph"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-header-dark.png"><img src="assets/profile/contact-header-light.png" width="100%" alt="Contact. Say hello."></picture></p>
+<p align="center"><a href="https://linkedin.com/in/virgiawanly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-linkedin-dark.png"><img src="assets/profile/contact-linkedin-light.png" width="50%" alt="LinkedIn"></picture></a><a href="https://instagram.com/virgiawanly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-instagram-dark.png"><img src="assets/profile/contact-instagram-light.png" width="50%" alt="Instagram"></picture></a></p>
