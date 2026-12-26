@@ -1,0 +1,90 @@
+<svg width="990" height="152" viewBox="0 0 990 152" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Trophies">
+  
+    <defs>
+      <linearGradient id="trophies-dark-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#DA7757"/>
+        <stop offset="100%" stop-color="#F0A868"/>
+      </linearGradient>
+      <linearGradient id="trophies-dark-area" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#DA7757" stop-opacity="0.34"/>
+        <stop offset="65%" stop-color="#F0A868" stop-opacity="0.10"/>
+        <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+      </linearGradient>
+      <radialGradient id="trophies-dark-glow" cx="85%" cy="20%" r="70%">
+        <stop offset="0%" stop-color="#DA7757" stop-opacity="0.14"/>
+        <stop offset="60%" stop-color="#F0A868" stop-opacity="0.05"/>
+        <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+  
+  <rect x="0.5" y="0.5" width="989" height="151" rx="12" fill="#0D1117" stroke="#2E2520"/>
+  <rect x="0.5" y="0.5" width="989" height="151" rx="12" fill="url(#trophies-dark-glow)"/>
+  <text x="24" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="url(#trophies-dark-accent)">GitHub Trophies</text>
+  
+      <g transform="translate(20.0, 50)">
+        <rect x="0" y="0" width="146.7" height="86" rx="10" fill="#161312" stroke="#2E2520"/>
+        <g transform="translate(12, 10) scale(0.95)">
+          <path d="M8 2h8v2h3v3c0 2.2-1.6 4-3.7 4.3A5.5 5.5 0 0 1 13 13.8V16h3v2H8v-2h3v-2.2a5.5 5.5 0 0 1-2.3-2.5C6.6 11 5 9.2 5 7V4h3V2zm-1 4v1c0 1.1.7 2.1 1.7 2.4-.2-.8-.3-1.6-.3-2.4V6H7zm10 0h-1.4v1c0 .8-.1 1.6-.3 2.4 1-.3 1.7-1.3 1.7-2.4V6z" fill="#E89B7C"/>
+        </g>
+        <text x="134.7" y="24" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#E89B7C">A</text>
+        <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F3EDE8">Stars</text>
+        <text x="12" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9A8E85">10 total</text>
+        <rect x="12" y="72" width="122.7" height="4.5" rx="2.25" fill="#26201D"/>
+        <rect x="12" y="72" width="40.9" height="4.5" rx="2.25" fill="url(#trophies-dark-accent)"/>
+      </g>
+      <g transform="translate(180.7, 50)">
+        <rect x="0" y="0" width="146.7" height="86" rx="10" fill="#161312" stroke="#2E2520"/>
+        <g transform="translate(12, 10) scale(0.95)">
+          <path d="M8 2h8v2h3v3c0 2.2-1.6 4-3.7 4.3A5.5 5.5 0 0 1 13 13.8V16h3v2H8v-2h3v-2.2a5.5 5.5 0 0 1-2.3-2.5C6.6 11 5 9.2 5 7V4h3V2zm-1 4v1c0 1.1.7 2.1 1.7 2.4-.2-.8-.3-1.6-.3-2.4V6H7zm10 0h-1.4v1c0 .8-.1 1.6-.3 2.4 1-.3 1.7-1.3 1.7-2.4V6z" fill="#F0A868"/>
+        </g>
+        <text x="134.7" y="24" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#F0A868">AAA</text>
+        <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F3EDE8">Commits</text>
+        <text x="12" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9A8E85">529 total</text>
+        <rect x="12" y="72" width="122.7" height="4.5" rx="2.25" fill="#26201D"/>
+        <rect x="12" y="72" width="92.7" height="4.5" rx="2.25" fill="url(#trophies-dark-accent)"/>
+      </g>
+      <g transform="translate(341.3, 50)">
+        <rect x="0" y="0" width="146.7" height="86" rx="10" fill="#161312" stroke="#2E2520"/>
+        <g transform="translate(12, 10) scale(0.95)">
+          <path d="M8 2h8v2h3v3c0 2.2-1.6 4-3.7 4.3A5.5 5.5 0 0 1 13 13.8V16h3v2H8v-2h3v-2.2a5.5 5.5 0 0 1-2.3-2.5C6.6 11 5 9.2 5 7V4h3V2zm-1 4v1c0 1.1.7 2.1 1.7 2.4-.2-.8-.3-1.6-.3-2.4V6H7zm10 0h-1.4v1c0 .8-.1 1.6-.3 2.4 1-.3 1.7-1.3 1.7-2.4V6z" fill="#F0A868"/>
+        </g>
+        <text x="134.7" y="24" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#F0A868">AA</text>
+        <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F3EDE8">Pull Requests</text>
+        <text x="12" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9A8E85">16 total</text>
+        <rect x="12" y="72" width="122.7" height="4.5" rx="2.25" fill="#26201D"/>
+        <rect x="12" y="72" width="56.1" height="4.5" rx="2.25" fill="url(#trophies-dark-accent)"/>
+      </g>
+      <g transform="translate(502.0, 50)">
+        <rect x="0" y="0" width="146.7" height="86" rx="10" fill="#161312" stroke="#2E2520"/>
+        <g transform="translate(12, 10) scale(0.95)">
+          <path d="M8 2h8v2h3v3c0 2.2-1.6 4-3.7 4.3A5.5 5.5 0 0 1 13 13.8V16h3v2H8v-2h3v-2.2a5.5 5.5 0 0 1-2.3-2.5C6.6 11 5 9.2 5 7V4h3V2zm-1 4v1c0 1.1.7 2.1 1.7 2.4-.2-.8-.3-1.6-.3-2.4V6H7zm10 0h-1.4v1c0 .8-.1 1.6-.3 2.4 1-.3 1.7-1.3 1.7-2.4V6z" fill="#E89B7C"/>
+        </g>
+        <text x="134.7" y="24" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#E89B7C">C</text>
+        <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F3EDE8">Issues</text>
+        <text x="12" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9A8E85">0 total</text>
+        <rect x="12" y="72" width="122.7" height="4.5" rx="2.25" fill="#26201D"/>
+        <rect x="12" y="72" width="6.0" height="4.5" rx="2.25" fill="url(#trophies-dark-accent)"/>
+      </g>
+      <g transform="translate(662.7, 50)">
+        <rect x="0" y="0" width="146.7" height="86" rx="10" fill="#161312" stroke="#2E2520"/>
+        <g transform="translate(12, 10) scale(0.95)">
+          <path d="M8 2h8v2h3v3c0 2.2-1.6 4-3.7 4.3A5.5 5.5 0 0 1 13 13.8V16h3v2H8v-2h3v-2.2a5.5 5.5 0 0 1-2.3-2.5C6.6 11 5 9.2 5 7V4h3V2zm-1 4v1c0 1.1.7 2.1 1.7 2.4-.2-.8-.3-1.6-.3-2.4V6H7zm10 0h-1.4v1c0 .8-.1 1.6-.3 2.4 1-.3 1.7-1.3 1.7-2.4V6z" fill="#F0A868"/>
+        </g>
+        <text x="134.7" y="24" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#F0A868">AA</text>
+        <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F3EDE8">Repositories</text>
+        <text x="12" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9A8E85">18 total</text>
+        <rect x="12" y="72" width="122.7" height="4.5" rx="2.25" fill="#26201D"/>
+        <rect x="12" y="72" width="92.0" height="4.5" rx="2.25" fill="url(#trophies-dark-accent)"/>
+      </g>
+      <g transform="translate(823.3, 50)">
+        <rect x="0" y="0" width="146.7" height="86" rx="10" fill="#161312" stroke="#2E2520"/>
+        <g transform="translate(12, 10) scale(0.95)">
+          <path d="M8 2h8v2h3v3c0 2.2-1.6 4-3.7 4.3A5.5 5.5 0 0 1 13 13.8V16h3v2H8v-2h3v-2.2a5.5 5.5 0 0 1-2.3-2.5C6.6 11 5 9.2 5 7V4h3V2zm-1 4v1c0 1.1.7 2.1 1.7 2.4-.2-.8-.3-1.6-.3-2.4V6H7zm10 0h-1.4v1c0 .8-.1 1.6-.3 2.4 1-.3 1.7-1.3 1.7-2.4V6z" fill="#F0A868"/>
+        </g>
+        <text x="134.7" y="24" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#F0A868">AAA</text>
+        <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F3EDE8">Followers</text>
+        <text x="12" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9A8E85">38 total</text>
+        <rect x="12" y="72" width="122.7" height="4.5" rx="2.25" fill="#26201D"/>
+        <rect x="12" y="72" width="62.2" height="4.5" rx="2.25" fill="url(#trophies-dark-accent)"/>
+      </g>
+</svg>
