@@ -6,21 +6,21 @@ Full stack developer in West Java, Indonesia — building web, mobile, and UI/UX
 
 <br/>
 
-![React](https://img.shields.io/badge/React-111622?style=flat-square&logo=react&logoColor=4ADE9C)
-![Next.js](https://img.shields.io/badge/Next.js-111622?style=flat-square&logo=nextdotjs&logoColor=E6EDF3)
-![Angular](https://img.shields.io/badge/Angular-111622?style=flat-square&logo=angular&logoColor=A78BFA)
-![Vue.js](https://img.shields.io/badge/Vue.js-111622?style=flat-square&logo=vuedotjs&logoColor=4ADE9C)
-![TypeScript](https://img.shields.io/badge/TypeScript-111622?style=flat-square&logo=typescript&logoColor=8B5CF6)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111622?style=flat-square&logo=tailwindcss&logoColor=4ADE9C)
-![Laravel](https://img.shields.io/badge/Laravel-111622?style=flat-square&logo=laravel&logoColor=A78BFA)
-![Node.js](https://img.shields.io/badge/Node.js-111622?style=flat-square&logo=nodedotjs&logoColor=4ADE9C)
-![Go](https://img.shields.io/badge/Go-111622?style=flat-square&logo=go&logoColor=8B5CF6)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111622?style=flat-square&logo=postgresql&logoColor=A78BFA)
-![Flutter](https://img.shields.io/badge/Flutter-111622?style=flat-square&logo=flutter&logoColor=4ADE9C)
-![Ionic](https://img.shields.io/badge/Ionic-111622?style=flat-square&logo=ionic&logoColor=8B5CF6)
-![Git](https://img.shields.io/badge/Git-111622?style=flat-square&logo=git&logoColor=A78BFA)
-![Docker](https://img.shields.io/badge/Docker-111622?style=flat-square&logo=docker&logoColor=4ADE9C)
-![Figma](https://img.shields.io/badge/Figma-111622?style=flat-square&logo=figma&logoColor=8B5CF6)
+![React](https://img.shields.io/badge/React-161312?style=flat-square&logo=react&logoColor=DA7757)
+![Next.js](https://img.shields.io/badge/Next.js-161312?style=flat-square&logo=nextdotjs&logoColor=F3EDE8)
+![Angular](https://img.shields.io/badge/Angular-161312?style=flat-square&logo=angular&logoColor=E89B7C)
+![Vue.js](https://img.shields.io/badge/Vue.js-161312?style=flat-square&logo=vuedotjs&logoColor=DA7757)
+![TypeScript](https://img.shields.io/badge/TypeScript-161312?style=flat-square&logo=typescript&logoColor=F0A868)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161312?style=flat-square&logo=tailwindcss&logoColor=DA7757)
+![Laravel](https://img.shields.io/badge/Laravel-161312?style=flat-square&logo=laravel&logoColor=E89B7C)
+![Node.js](https://img.shields.io/badge/Node.js-161312?style=flat-square&logo=nodedotjs&logoColor=DA7757)
+![Go](https://img.shields.io/badge/Go-161312?style=flat-square&logo=go&logoColor=F0A868)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161312?style=flat-square&logo=postgresql&logoColor=E89B7C)
+![Flutter](https://img.shields.io/badge/Flutter-161312?style=flat-square&logo=flutter&logoColor=DA7757)
+![Ionic](https://img.shields.io/badge/Ionic-161312?style=flat-square&logo=ionic&logoColor=F0A868)
+![Git](https://img.shields.io/badge/Git-161312?style=flat-square&logo=git&logoColor=E89B7C)
+![Docker](https://img.shields.io/badge/Docker-161312?style=flat-square&logo=docker&logoColor=DA7757)
+![Figma](https://img.shields.io/badge/Figma-161312?style=flat-square&logo=figma&logoColor=F0A868)
 
 <br/>
 
@@ -65,7 +65,7 @@ Full stack developer in West Java, Indonesia — building web, mobile, and UI/UX
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111622?style=flat-square&logo=linkedin&logoColor=4ADE9C)](https://linkedin.com/in/virgiawanly)
-[![Instagram](https://img.shields.io/badge/Instagram-111622?style=flat-square&logo=instagram&logoColor=A78BFA)](https://instagram.com/virgiawanly)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161312?style=flat-square&logo=linkedin&logoColor=DA7757)](https://linkedin.com/in/virgiawanly)
+[![Instagram](https://img.shields.io/badge/Instagram-161312?style=flat-square&logo=instagram&logoColor=E89B7C)](https://instagram.com/virgiawanly)
 
 </div>

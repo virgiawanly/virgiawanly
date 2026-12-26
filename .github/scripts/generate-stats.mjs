@@ -9,35 +9,35 @@ const USE_MOCK = process.argv.includes('--mock');
 const THEMES = {
   dark: {
     bg: '#0D1117',
-    cardBg: '#111622',
-    border: '#262D3D',
-    title: '#E6EDF3',
-    text: '#C9D1D9',
-    muted: '#8B949E',
-    grid: '#1F2636',
-    mint: '#4ADE9C',
-    violet: '#8B5CF6',
-    lavender: '#A78BFA',
-    ringTrack: '#1E2534',
-    gold: '#FBBF24',
-    silver: '#CBD5E1',
-    bronze: '#F59E0B',
+    cardBg: '#161312',
+    border: '#2E2520',
+    title: '#F3EDE8',
+    text: '#D4CAC2',
+    muted: '#9A8E85',
+    grid: '#26201D',
+    primary: '#DA7757',
+    secondary: '#F0A868',
+    soft: '#E89B7C',
+    ringTrack: '#26201D',
+    gold: '#F5B942',
+    silver: '#D6D0CA',
+    bronze: '#D97B4A',
   },
   light: {
     bg: '#FFFFFF',
-    cardBg: '#F8FAFC',
-    border: '#D8DEE9',
-    title: '#111827',
-    text: '#1F2937',
-    muted: '#64748B',
-    grid: '#E2E8F0',
-    mint: '#2CA882',
-    violet: '#6D4AFF',
-    lavender: '#7C5CFA',
-    ringTrack: '#E2E8F0',
-    gold: '#D97706',
-    silver: '#64748B',
-    bronze: '#B45309',
+    cardBg: '#FCF7F4',
+    border: '#E8D8CE',
+    title: '#1F1612',
+    text: '#3D2E27',
+    muted: '#7A685E',
+    grid: '#EFE4DC',
+    primary: '#C45F3F',
+    secondary: '#DA7757',
+    soft: '#E08A4E',
+    ringTrack: '#EDE1D9',
+    gold: '#C97A12',
+    silver: '#786D66',
+    bronze: '#A84E24',
   },
 };
 
@@ -294,17 +294,17 @@ function baseDefs(t, idPrefix) {
   return `
     <defs>
       <linearGradient id="${idPrefix}-accent" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="${t.mint}"/>
-        <stop offset="100%" stop-color="${t.violet}"/>
+        <stop offset="0%" stop-color="${t.primary}"/>
+        <stop offset="100%" stop-color="${t.secondary}"/>
       </linearGradient>
       <linearGradient id="${idPrefix}-area" x1="0%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%" stop-color="${t.violet}" stop-opacity="0.34"/>
-        <stop offset="65%" stop-color="${t.mint}" stop-opacity="0.10"/>
+        <stop offset="0%" stop-color="${t.primary}" stop-opacity="0.34"/>
+        <stop offset="65%" stop-color="${t.secondary}" stop-opacity="0.10"/>
         <stop offset="100%" stop-color="${t.bg}" stop-opacity="0"/>
       </linearGradient>
       <radialGradient id="${idPrefix}-glow" cx="85%" cy="20%" r="70%">
-        <stop offset="0%" stop-color="${t.violet}" stop-opacity="0.14"/>
-        <stop offset="60%" stop-color="${t.mint}" stop-opacity="0.05"/>
+        <stop offset="0%" stop-color="${t.primary}" stop-opacity="0.14"/>
+        <stop offset="60%" stop-color="${t.secondary}" stop-opacity="0.05"/>
         <stop offset="100%" stop-color="${t.bg}" stop-opacity="0"/>
       </radialGradient>
     </defs>
@@ -332,7 +332,7 @@ function renderStatsCard(stats, t, mode) {
     .map(
       (row, i) => `
       <g transform="translate(24, ${64 + i * 24})">
-        <circle cx="4" cy="-4" r="3" fill="${i % 2 === 0 ? t.mint : t.violet}"/>
+        <circle cx="4" cy="-4" r="3" fill="${i % 2 === 0 ? t.primary : t.secondary}"/>
         <text x="16" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="${t.text}">${escapeXml(row.label)}</text>
         <text x="275" y="0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="${t.title}">${escapeXml(row.value)}</text>
       </g>`
@@ -389,7 +389,7 @@ function renderStreakCard(stats, t, mode) {
     <circle cx="0" cy="78" r="38" stroke="${t.ringTrack}" stroke-width="5" fill="none"/>
     <circle cx="0" cy="78" r="38" stroke="url(#streak-${mode}-accent)" stroke-width="5" fill="none" stroke-linecap="round"/>
     <text x="0" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="${t.title}">${escapeXml(fmtNum(current.count))}</text>
-    <text x="0" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="${t.mint}">Current Streak</text>
+    <text x="0" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="${t.primary}">Current Streak</text>
     <text x="0" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="${t.muted}">${escapeXml(currentRange)}</text>
   </g>
 
@@ -409,7 +409,7 @@ function renderTopLangsCard(stats, t, mode) {
   const barW = w - 48;
   const barH = 12;
 
-  const fallbackColors = [t.mint, t.violet, t.lavender, '#38BDF8', '#FBBF24', '#F472B6', '#34D399', '#94A3B8'];
+  const fallbackColors = [t.primary, t.secondary, t.soft, '#D98E5C', '#F5B942', '#C96A5B', '#A68A7B', '#8B7B72'];
   const totalSize = stats.languages.reduce((s, l) => s + l.size, 0) || 1;
   const langs = stats.languages.map((l, idx) => ({
     ...l,
@@ -511,7 +511,7 @@ function renderActivityGraph(stats, t, mode) {
   const dots = points
     .map(
       (p) =>
-        `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.contributionCount > 0 ? 3.5 : 2}" fill="${p.contributionCount > 0 ? t.mint : t.grid}" stroke="${t.bg}" stroke-width="1.5"/>`
+        `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.contributionCount > 0 ? 3.5 : 2}" fill="${p.contributionCount > 0 ? t.primary : t.grid}" stroke="${t.bg}" stroke-width="1.5"/>`
     )
     .join('');
 
@@ -554,7 +554,7 @@ function renderTrophies(stats, t, mode) {
   const cards = items
     .map((item, i) => {
       const x = padX + i * (cardW + cardGap);
-      const cupColor = item.level >= 5 ? t.mint : item.level >= 3 ? t.violet : t.lavender;
+      const cupColor = item.level >= 5 ? t.primary : item.level >= 3 ? t.secondary : t.soft;
       const barW = cardW - 24;
       const fillW = Math.max(6, barW * item.progress);
       return `
