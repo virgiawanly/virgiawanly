@@ -26,6 +26,18 @@ jobs:
           github_user_name: virgiawanly
           games: 'puzzle-bobble'
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate GitHub Stats SVGs
+        run: node .github/scripts/generate-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: virgiawanly
+          OUTPUT_DIR: dist
+
       - name: Push SVG to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
