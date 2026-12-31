@@ -2,25 +2,7 @@
 
 # Virgiawan Listiyandi
 
-Full stack developer in West Java, Indonesia — building web, mobile, and UI/UX systems.
-
-<br/>
-
-![React](https://img.shields.io/badge/React-161312?style=flat-square&logo=react&logoColor=DA7757)
-![Next.js](https://img.shields.io/badge/Next.js-161312?style=flat-square&logo=nextdotjs&logoColor=F3EDE8)
-![Angular](https://img.shields.io/badge/Angular-161312?style=flat-square&logo=angular&logoColor=E89B7C)
-![Vue.js](https://img.shields.io/badge/Vue.js-161312?style=flat-square&logo=vuedotjs&logoColor=DA7757)
-![TypeScript](https://img.shields.io/badge/TypeScript-161312?style=flat-square&logo=typescript&logoColor=F0A868)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161312?style=flat-square&logo=tailwindcss&logoColor=DA7757)
-![Laravel](https://img.shields.io/badge/Laravel-161312?style=flat-square&logo=laravel&logoColor=E89B7C)
-![Node.js](https://img.shields.io/badge/Node.js-161312?style=flat-square&logo=nodedotjs&logoColor=DA7757)
-![Go](https://img.shields.io/badge/Go-161312?style=flat-square&logo=go&logoColor=F0A868)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161312?style=flat-square&logo=postgresql&logoColor=E89B7C)
-![Flutter](https://img.shields.io/badge/Flutter-161312?style=flat-square&logo=flutter&logoColor=DA7757)
-![Ionic](https://img.shields.io/badge/Ionic-161312?style=flat-square&logo=ionic&logoColor=F0A868)
-![Git](https://img.shields.io/badge/Git-161312?style=flat-square&logo=git&logoColor=E89B7C)
-![Docker](https://img.shields.io/badge/Docker-161312?style=flat-square&logo=docker&logoColor=DA7757)
-![Figma](https://img.shields.io/badge/Figma-161312?style=flat-square&logo=figma&logoColor=F0A868)
+Once an Engineer, Now a Vibe Coder :)
 
 <br/>
 
@@ -65,7 +47,7 @@ Full stack developer in West Java, Indonesia — building web, mobile, and UI/UX
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161312?style=flat-square&logo=linkedin&logoColor=DA7757)](https://linkedin.com/in/virgiawanly)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161312?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0RBNzc1NyI%2BPHBhdGggZD0iTTE5IDBINUMyLjIzOSAwIDAgMi4yMzkgMCA1djE0YzAgMi43NjEgMi4yMzkgNSA1IDVoMTRjMi43NjIgMCA1LTIuMjM5IDUtNVY1YzAtMi43NjEtMi4yMzgtNS01LTV6TTggMTlINVY4aDN2MTF6TTYuNSA2LjczMmMtLjk2NiAwLTEuNzUtLjc5LTEuNzUtMS43NjRzLjc4NC0xLjc2NCAxLjc1LTEuNzY0IDEuNzUuNzkgMS43NSAxLjc2NC0uNzgzIDEuNzY0LTEuNzUgMS43NjR6TTIwIDE5aC0zdi01LjYwNGMwLTMuMzY4LTQtMy4xMTMtNCAwVjE5aC0zVjhoM3YxLjc2NWMxLjM5Ni0yLjU4NiA3LTIuNzc3IDcgMi40NzZWMTl6Ii8%2BPC9zdmc%2B)](https://linkedin.com/in/virgiawanly)
 [![Instagram](https://img.shields.io/badge/Instagram-161312?style=flat-square&logo=instagram&logoColor=E89B7C)](https://instagram.com/virgiawanly)
 
 </div>
