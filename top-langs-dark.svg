@@ -1,0 +1,54 @@
+<svg width="495" height="185" viewBox="0 0 495 185" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  
+    <defs>
+      <linearGradient id="langs-dark-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#DA7757"/>
+        <stop offset="100%" stop-color="#F0A868"/>
+      </linearGradient>
+      <linearGradient id="langs-dark-area" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#DA7757" stop-opacity="0.34"/>
+        <stop offset="65%" stop-color="#F0A868" stop-opacity="0.10"/>
+        <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+      </linearGradient>
+      <radialGradient id="langs-dark-glow" cx="85%" cy="20%" r="70%">
+        <stop offset="0%" stop-color="#DA7757" stop-opacity="0.14"/>
+        <stop offset="60%" stop-color="#F0A868" stop-opacity="0.05"/>
+        <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+  
+  <clipPath id="langs-dark-bar">
+    <rect x="24" y="54" width="447" height="12" rx="6"/>
+  </clipPath>
+  <rect x="0.5" y="0.5" width="494" height="184" rx="12" fill="#0D1117" stroke="#2E2520"/>
+  <rect x="0.5" y="0.5" width="494" height="184" rx="12" fill="url(#langs-dark-glow)"/>
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="url(#langs-dark-accent)">Most Used Languages</text>
+  <rect x="24" y="54" width="447" height="12" rx="6" fill="#26201D"/>
+  <g clip-path="url(#langs-dark-bar)"><rect x="24.00" y="54" width="224.36" height="12" fill="#f7523f"/><rect x="248.36" y="54" width="216.04" height="12" fill="#4F5D95"/><rect x="464.41" y="54" width="5.07" height="12" fill="#f1e05a"/><rect x="469.48" y="54" width="1.27" height="12" fill="#89e051"/><rect x="470.75" y="54" width="0.25" height="12" fill="#e34c26"/></g>
+  
+      <g transform="translate(24, 92)">
+        <circle cx="5" cy="-4" r="5" fill="#f7523f"/>
+        <text x="16" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#D4CAC2">Blade</text>
+        <text x="208" y="0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9A8E85">50.2%</text>
+      </g>
+      <g transform="translate(252, 92)">
+        <circle cx="5" cy="-4" r="5" fill="#4F5D95"/>
+        <text x="16" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#D4CAC2">PHP</text>
+        <text x="208" y="0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9A8E85">48.3%</text>
+      </g>
+      <g transform="translate(24, 115)">
+        <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
+        <text x="16" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#D4CAC2">JavaScript</text>
+        <text x="208" y="0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9A8E85">1.1%</text>
+      </g>
+      <g transform="translate(252, 115)">
+        <circle cx="5" cy="-4" r="5" fill="#89e051"/>
+        <text x="16" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#D4CAC2">Shell</text>
+        <text x="208" y="0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9A8E85">0.3%</text>
+      </g>
+      <g transform="translate(24, 138)">
+        <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
+        <text x="16" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#D4CAC2">HTML</text>
+        <text x="208" y="0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9A8E85">0.1%</text>
+      </g>
+</svg>
